@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 213｜Cool Monochrome Concept on Warm Paper: distils the mood, relationship and direction of a photo into a tiny conceptual line-drawing vignette — thin, slightly hesitant hand-drawn lines, simple silhouettes, a few traces and symbolic shapes, the subject allowed to be partial — drawn in a single muted cool colour (indigo, blue-violet or grey-violet) on warm grey-beige old paper, with most of the area left empty and a few small, delicate manuscript-like words or short phrases. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-213 or asks for poetic, minimal, monochrome blue line illustration on warm paper from a photo.",
-  "short_description": "暖纸冷色观念线稿：把照片收成暖旧纸上一枚冷色单线的诗意小品",
+  "short_description": "靛蓝小景·大面积负空间·老茶罐贴纸：把照片收成暖旧纸上一枚冷色单线的诗意小品",
   "zh-CN": {
-    "name": "暖纸冷色观念线稿",
+    "name": "靛蓝小景·大面积负空间·老茶罐贴纸",
+    "old_name": "暖纸冷色观念线稿",
+    "open": "你拍得再艳的彩照，落到这儿也只剩旧纸上的一小块蓝紫。大片的空白干脆不填满，只搁几行小字。",
+    "points": [
+      {
+        "title": "红草莓盖成蓝印章",
+        "text": "原图里的红草莓挂在花叶和蓝天下，果皮还湿漉漉的。换到暖米粗纸上，就只用蓝紫单色画了一枝，果皮亮的地方直接透着底纸。看着像盖在毛边纸上的橡皮章，摸上去干干糙糙的。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "船尾的蓝线还在推水",
+        "text": "湖畔小镇那张，暖米旧纸上的湖面画得稀疏，水纹断断续续。小艇船尾却往右拖出一串密实的横斜短线。船身是停在纸上了，那道尾痕倒还在哗哗推水。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "提示词里有个「纸张透底」，管的就是亮部怎么处理：它不涂白颜料，直接让暖底纸从笔触之间露出来。你定好旧纸底和单一冷色，再把「纸张透底」写进去，单色画就不会闷。",
+    "trick_prompt": "暖米旧纸底极简小品，单一低饱和靛蓝细线与剪影画极小主体，留大面积负空间，靠笔触疏密与纸张透底出层次，空白处配少量小字。",
+    "when": "拍到湖上的小艇、山前的旧车，或者挂满水珠的红草莓时用。",
     "tagline": "把照片里的情绪和关系，收成暖旧纸上一枚冷色单线的诗意小品。",
     "look": "照片里的情绪、关系和方向被提炼成一枚很小的观念插画：细而略带停顿的手绘线、简单剪影和几道轨迹，主体可以不完整，更像一个带心理暗示的符号。底色是暖灰米色的旧纸，图形和文字统一用一种低饱和冷色画，比如靛蓝、蓝紫或灰紫，靠深浅和纸张透底分出层次。大部分画面留白，用来表达空气、距离或停顿。留白里散着几个小而纤细、带手稿和旧印刷味道的字词或短句。",
     "traits": ["冷色单色线稿", "暖旧纸底", "极小主体", "视觉隐喻", "诗性小字"],
