@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 213｜Cool Monochrome Concept on Warm Paper: distils the mood, relationship and direction of a photo into a tiny conceptual line-drawing vignette — thin, slightly hesitant hand-drawn lines, simple silhouettes, a few traces and symbolic shapes, the subject allowed to be partial — drawn in a single muted cool colour (indigo, blue-violet or grey-violet) on warm grey-beige old paper, with most of the area left empty and a few small, delicate manuscript-like words or short phrases. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-213 or asks for poetic, minimal, monochrome blue line illustration on warm paper from a photo.",
+  "skill_description": "XXD Panel 213｜Indigo Vignette · Negative Space · Vintage Tea Tin Label: distils the mood, relationship and direction of a photo into a tiny conceptual line-drawing vignette — thin, slightly hesitant hand-drawn lines, simple silhouettes, a few traces and symbolic shapes, the subject allowed to be partial — drawn in a single muted cool colour (indigo, blue-violet or grey-violet) on warm grey-beige old paper, with most of the area left empty and a few small, delicate manuscript-like words or short phrases. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-213 or asks for poetic, minimal, monochrome blue line illustration on warm paper from a photo. Formerly Cool Monochrome Concept on Warm Paper.",
   "short_description": "靛蓝小景·大面积负空间·老茶罐贴纸：把照片收成暖旧纸上一枚冷色单线的诗意小品",
   "zh-CN": {
     "name": "靛蓝小景·大面积负空间·老茶罐贴纸",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Cool Monochrome Concept on Warm Paper",
+    "name": "Indigo Vignette · Negative Space · Vintage Tea Tin Label",
+    "old_name": "Cool Monochrome Concept on Warm Paper",
+    "open": "Even the most colourful photo you take becomes a small patch of blue-violet on old paper here. The broad blank space is left unfilled, with just a few little lines of type.",
+    "points": [
+      {
+        "title": "Red strawberries, stamped in blue",
+        "text": "In the original photo, red strawberries hang among flowers and leaves beneath a blue sky, their skins still wet. On rough, warm ivory paper, a single strawberry branch is drawn in blue-violet, with the bright parts of the fruit showing the paper through. It looks like a rubber stamp pressed onto deckle-edged paper, dry and rough to the touch.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "The blue wake still churns behind the boat",
+        "text": "In the lakeside town image, the lake is sketched sparsely on warm, aged ivory paper, with ripples that come and go. But behind the little boat, a dense trail of short slanting lines stretches to the right. The boat has stopped on the paper, while its wake still seems to be rushing through the water.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "In the prompt, “paper showing through” describes how to handle the highlights: no white paint, just the warm base paper showing between the strokes. Set an old paper base and a single cool hue, then add “paper showing through” so the monochrome image does not feel heavy.",
+    "trick_prompt": "Minimal vignette on warm aged ivory paper, a tiny subject rendered with fine lines and as a silhouette in a single muted indigo, broad negative space, depth from the spacing and density of strokes and paper showing through, a few small lines of type in the blank space.",
+    "when": "Use it for a little boat on a lake, an old car in front of mountains, or red strawberries covered in water droplets.",
     "tagline": "Distils the mood and relationships in a photo into a tiny cool-toned line drawing on warm old paper.",
     "look": "The mood, relationship and direction in your photo become one tiny conceptual illustration: thin hand-drawn lines with small hesitations, simple silhouettes and a few traces, the subject sometimes left incomplete so it reads more like a symbol. The ground is warm grey-beige old paper, and every shape and word is drawn in one muted cool colour such as indigo, blue-violet or grey-violet, layered only through density and the paper showing through. Most of the page is left empty to suggest air, distance or a pause. A few small, delicate words or phrases with a manuscript and old-print feel are scattered in that space.",
     "traits": ["Cool monochrome line", "Warm old paper", "Tiny subject", "Visual metaphor", "Poetic small type"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "暖かな紙の寒色概念線画",
-    "tagline": "写真の気分や関係を、暖かな古紙に寒色一色で描く小さな詩的線画にします。",
+    "name": "藍の小景・広い余白・古い茶缶のシール",
+    "old_name": "暖かな紙の寒色概念線画",
+    "open": "どんなに色鮮やかな写真も、ここでは古い紙に刷った小さな青紫のひと区画に変わります。広い余白は無理に埋めず、小さな文字を数行だけ添えます。",
+    "points": [
+      {
+        "title": "赤いいちごが青いスタンプに",
+        "text": "元の写真では、赤いいちごが花や葉の間にぶら下がり、青空が広がっています。実の表面はまだ濡れています。生成り色のざらついた紙に描き直すと、枝のついたいちごが青紫の単色で描かれ、実の明るいところからは紙の色が透けています。毛羽立った紙に押した消しゴムはんこのようで、乾いてざらざらした手触りまで伝わってきます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "船尾の青い線がまだ水を押す",
+        "text": "湖畔の町の絵では、生成り色の古い紙に描かれた湖面はまばらで、波紋も途切れ途切れです。ところが小舟の船尾からは、右へ向かって横や斜めの短い線がびっしりと伸びています。船体は紙の上で止まっているのに、尾を引く跡はまだ水をざあざあと押し分けて進んでいるようです。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "プロンプトの「紙の透け」は、明るい部分の扱いを決める言葉です。白い絵の具を塗らず、筆の間から暖色の紙の色をそのまま見せます。古い紙の地色と単色の寒色を決めてから「紙の透け」と書き足せば、単色の絵が重たい印象になりません。",
+    "trick_prompt": "暖かみのある生成り色の古紙を背景にしたミニマルな小品。彩度を抑えた藍色の細線とシルエットだけで、ごく小さなモチーフを描く。広い余白を残し、筆触の密度と紙の透けで奥行きを出す。余白に小さな文字を少し添える。",
+    "when": "湖の小舟や山の前の古い車、あるいは水滴をまとった赤いいちごを撮ったときに使います。",
+    "tagline": "写真に写る気分や関係を、暖かみのある古紙に寒色の単色線画で描く、詩的な小品へとまとめます。",
     "look": "写真の気分、関係、向きを、ごく小さな概念的イラストに抽出します。細く、ところどころ止まる手描きの線、簡単なシルエット、数本の軌跡で描き、主役は欠けていてもよく、心の記号のように見えます。地は暖かい灰色がかったベージュの古紙で、図形も文字も藍、青紫、灰紫などの低彩度の寒色一色で描き、濃淡と紙の透けで層をつくります。画面の大部分は余白で、空気や距離、間を表します。余白には、手稿や古い活字の気配がある小さく繊細な言葉や短い句が散らばります。",
-    "traits": ["寒色一色の線画", "暖かな古紙", "極小の主役", "視覚的な比喩", "詩的な小さな文字"],
+    "traits": ["寒色の単色線画", "暖かみのある古紙", "ごく小さなモチーフ", "視覚的なメタファー", "詩的な小さな文字"],
     "good": [
       "気分や関係が感じられる瞬間：ひとりで海を見る人、並んで歩く二人、窓辺の猫",
       "シンプルな一つの物や景色：椅子、一本の木、街灯",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "따뜻한 종이 위 차가운 단색 개념화",
-    "tagline": "사진 속 감정과 관계를 따뜻한 옛 종이 위 차가운 단색 선의 작은 시적 그림으로 거둡니다.",
+    "name": "쪽빛 작은 풍경 · 넓은 여백 · 낡은 찻통 스티커",
+    "old_name": "따뜻한 종이 위 차가운 단색 개념화",
+    "open": "아무리 선명하게 찍은 컬러 사진도 여기 오면 낡은 종이 위에 청보랏빛 작은 그림 하나만 남아요. 넓은 여백은 굳이 채우지 않고 작은 글씨 몇 줄만 놓아둬요.",
+    "points": [
+      {
+        "title": "빨간 딸기가 파란 도장으로",
+        "text": "원본 사진 속 빨간 딸기는 꽃과 잎, 푸른 하늘 아래 매달려 있고, 껍질에는 물기가 촉촉하게 맺혀 있어요. 따뜻한 미색의 거친 종이 위에는 한 가지 푸른 보라색으로 가지 하나만 그렸고, 딸기의 밝은 부분은 바탕 종이가 그대로 비쳐 보여요. 가장자리가 거친 종이에 찍은 고무도장 같고, 만져 보면 까슬까슬해요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "배 뒤로 물을 미는 파란 선",
+        "text": "호숫가 마을 그림은 따뜻한 미색의 낡은 종이 위에 호수 표면을 성긴 선으로 그렸고, 물결은 띄엄띄엄 끊겨 있어요. 그런데 작은 배의 선미에서는 오른쪽으로 촘촘한 비스듬한 가로선이 이어져요. 배는 종이 위에 멈춰 있지만, 그 물결 자국은 아직도 철썩이며 물을 밀어내는 것 같아요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "프롬프트에 들어간 '종이 비침'은 밝은 부분을 어떻게 다룰지 정해 줘요. 흰 물감을 칠하는 대신 붓질 사이로 따뜻한 바탕 종이가 그대로 드러나게 해요. 낡은 종이 바탕과 차가운 단색을 정한 다음 '종이 비침'을 넣으면 단색 그림이 답답해지지 않아요.",
+    "trick_prompt": "따뜻한 미색의 낡은 종이 바탕, 미니멀한 작은 그림, 낮은 채도의 푸른 보라색 한 가지, 아주 작은 대상을 가는 선화와 실루엣으로 표현, 넓은 네거티브 스페이스, 붓질의 밀도 차이와 종이 비침으로 깊이감 표현, 여백에는 작은 글씨 몇 줄",
+    "when": "호수 위의 작은 배, 산 앞의 낡은 자동차, 물방울이 가득 맺힌 빨간 딸기를 찍었을 때 써요.",
+    "tagline": "사진 속 감정과 관계를 따뜻한 낡은 종이 위에 차가운 단색 선화로 담아 시적인 작은 소품으로 그려내요.",
     "look": "사진의 감정, 관계, 방향을 아주 작은 개념 일러스트로 뽑아냅니다. 가늘고 군데군데 머뭇거리는 손그림 선, 간단한 실루엣, 몇 개의 궤적으로 그리며, 주인공은 일부만 있어도 되어 마음의 기호처럼 보입니다. 바탕은 따뜻한 회베이지 옛 종이이고, 도형과 글자는 모두 남색, 청보라, 회보라 같은 채도 낮은 차가운 색 하나로 그리며 농담과 종이 비침으로 층을 만듭니다. 화면 대부분은 여백으로 남겨 공기, 거리, 멈춤을 표현합니다. 여백에는 원고나 옛 활자 느낌의 작고 섬세한 단어나 짧은 구절이 흩어져 있습니다.",
-    "traits": ["차가운 단색 선화", "따뜻한 옛 종이", "아주 작은 주인공", "시각적 은유", "시적인 작은 글자"],
+    "traits": ["차가운 단색 선화", "따뜻한 낡은 종이", "아주 작은 대상", "시각적 은유", "시적인 작은 글씨"],
     "good": [
       "감정이나 관계가 있는 순간: 혼자 바다를 보는 사람, 나란히 걷는 두 사람, 창가의 고양이",
       "단순한 하나의 사물이나 풍경: 의자, 나무 한 그루, 가로등",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رسم مفاهيمي بارد على ورق دافئ",
-    "tagline": "يكثّف مزاج الصورة وعلاقاتها في رسم خطي صغير بلون بارد واحد على ورق قديم دافئ.",
+    "name": "مشهد نيلي صغير · تكوين بالمساحة السلبية · ملصق علبة شاي قديمة",
+    "old_name": "رسم مفاهيمي بارد على ورق دافئ",
+    "open": "حتى الصورة الملوّنة بأشدّ الألوان لا يبقى منها هنا سوى رقعة صغيرة من الأزرق البنفسجي على ورق قديم. تُترك المساحة الواسعة فارغة، ولا يُكتب فيها إلا بضعة أسطر صغيرة.",
+    "points": [
+      {
+        "title": "الفراولة الحمراء كأنها ختم أزرق",
+        "text": "في الصورة الأصلية، تتدلّى الفراولة الحمراء بين الأزهار والأوراق وتحت السماء الزرقاء، وما زالت قطرات الماء تلمع على قشرتها. على الورق الخشن بلون عاجي دافئ، لا يبقى منها إلا غصن مرسوم بلون أزرق بنفسجي واحد، وتظهر أرضية الورق مباشرة في الأجزاء اللامعة من القشرة. تبدو كأنها ختم مطاطي طُبع على ورق ذي حواف مهترئة، بملمس جاف وخشن.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "الخط الأزرق خلف القارب ما زال يدفع الماء",
+        "text": "في صورة البلدة على ضفة البحيرة، رُسم سطح الماء على الورق القديم العاجي الدافئ بخطوط قليلة ومتقطعة. لكن مؤخرة القارب تجرّ إلى اليمين سلسلة كثيفة من الخطوط القصيرة الأفقية والمائلة. استقر القارب على الورق، أما أثره في الماء فما زال يوحي بحركة تدفع الماء.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "في الموجّه عبارة «ظهور أرضية الورق بين ضربات الرسم»، وهي التي تضبط معالجة المناطق الفاتحة: لا تُغطّى بطلاء أبيض، بل تظهر أرضية الورق الدافئة بين ضربات الرسم. حدّد أرضية الورق القديم ولوناً بارداً واحداً، ثم أضف «ظهور أرضية الورق بين ضربات الرسم»، كي لا تبدو الصورة الأحادية اللون مكتومة.",
+    "trick_prompt": "مشهد صغير بسيط على أرضية ورق قديم بلون عاجي دافئ، ارسم موضوعاً صغيراً جداً بخطوط رفيعة وصورة ظلية بلون نيلي واحد منخفض التشبّع، واترك مساحة سلبية واسعة، وأظهر الطبقات بتفاوت كثافة ضربات الرسم وبظهور أرضية الورق بينها، وأضف بضعة أسطر صغيرة في المساحة الفارغة.",
+    "when": "يناسب هذا الأسلوب صور قارب صغير على بحيرة، أو سيارة قديمة أمام جبل، أو فراولة حمراء تتدلّى وعليها قطرات ماء.",
+    "tagline": "يحوّل مشاعر الصورة والعلاقات فيها إلى مشهد شعري صغير، مرسوم بخطوط أحادية اللون الباردة على ورق قديم دافئ.",
     "look": "يتحوّل مزاج صورتك وعلاقاتها واتجاهها إلى رسم مفاهيمي صغير جداً: خطوط يدوية رفيعة فيها توقفات خفيفة، وظلال بسيطة، وبضعة مسارات، وقد يبقى العنصر ناقصاً فيبدو أقرب إلى رمز. الخلفية ورق قديم بلون بيج رمادي دافئ، وكل شكل وكلمة مرسوم بلون بارد خافت واحد مثل النيلي أو البنفسجي المزرق أو البنفسجي الرمادي، وتتدرج الطبقات بكثافة الخط وشفافية الورق وحدهما. يبقى معظم الصفحة فارغاً ليوحي بالهواء أو المسافة أو التوقف. وتتناثر فيه كلمات أو عبارات قليلة صغيرة رقيقة لها روح المخطوطة والطباعة القديمة.",
-    "traits": ["خط أحادي بارد", "ورق قديم دافئ", "عنصر صغير جداً", "استعارة بصرية", "كتابة شعرية صغيرة"],
+    "traits": ["رسم خطي أحادي اللون بألوان باردة", "أرضية ورق قديم دافئة", "موضوع صغير جداً", "استعارة بصرية", "كتابة صغيرة شاعرية"],
     "good": [
       "لحظات فيها مزاج أو علاقة: شخص وحيد أمام البحر، اثنان يمشيان جنباً إلى جنب، قطة عند النافذة",
       "شيء واحد بسيط أو منظر واحد: كرسي، شجرة، عمود إنارة",

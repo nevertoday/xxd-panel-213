@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 213｜Cool Monochrome Concept on Warm Paper
+# XXD Panel 213｜Indigo Vignette · Negative Space · Vintage Tea Tin Label
 
 **Distils the mood and relationships in a photo into a tiny cool-toned line drawing on warm old paper.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Even the most colourful photo you take becomes a small patch of blue-violet on old paper here. The broad blank space is left unfilled, with just a few little lines of type.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Red strawberries, stamped in blue"><br><strong>Red strawberries, stamped in blue</strong><br>In the original photo, red strawberries hang among flowers and leaves beneath a blue sky, their skins still wet. On rough, warm ivory paper, a single strawberry branch is drawn in blue-violet, with the bright parts of the fruit showing the paper through. It looks like a rubber stamp pressed onto deckle-edged paper, dry and rough to the touch.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="The blue wake still churns behind the boat"><br><strong>The blue wake still churns behind the boat</strong><br>In the lakeside town image, the lake is sketched sparsely on warm, aged ivory paper, with ripples that come and go. But behind the little boat, a dense trail of short slanting lines stretches to the right. The boat has stopped on the paper, while its wake still seems to be rushing through the water.</td>
+  </tr>
+</table>
+
+**Steal this trick:** In the prompt, “paper showing through” describes how to handle the highlights: no white paint, just the warm base paper showing between the strokes. Set an old paper base and a single cool hue, then add “paper showing through” so the monochrome image does not feel heavy.
+
+Copy this line:
+
+> Minimal vignette on warm aged ivory paper, a tiny subject rendered with fine lines and as a silhouette in a single muted indigo, broad negative space, depth from the spacing and density of strokes and paper showing through, a few small lines of type in the blank space.
+
+**When to use it:** Use it for a little boat on a lake, an old car in front of mountains, or red strawberries covered in water droplets.
+
+**Formerly:** Cool Monochrome Concept on Warm Paper<br>**Keywords:** Cool monochrome line · Warm old paper · Tiny subject · Visual metaphor · Poetic small type
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 213 prompt.
 
-- **What it looks like:** The mood, relationship and direction in your photo become one tiny conceptual illustration: thin hand-drawn lines with small hesitations, simple silhouettes and a few traces, the subject sometimes left incomplete so it reads more like a symbol. The ground is warm grey-beige old paper, and every shape and word is drawn in one muted cool colour such as indigo, blue-violet or grey-violet, layered only through density and the paper showing through. Most of the page is left empty to suggest air, distance or a pause. A few small, delicate words or phrases with a manuscript and old-print feel are scattered in that space.
-- **Keywords:** Cool monochrome line · Warm old paper · Tiny subject · Visual metaphor · Poetic small type
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
